@@ -56,7 +56,7 @@ Output CSV will be saved in `output/Employee_Output.csv` (configurable in proper
 1. **Clone the repository**
 
 ```bash
-git clone <your-repository-url>
+https://github.com/Vinod-0315/CSV-and-Database-Batch-Processing.git
 cd csv-database-batch
 ```
 
